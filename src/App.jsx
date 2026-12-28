@@ -2,7 +2,7 @@ import "./App.css";
 import BinaryBackground from "./BinaryBackground";
 import profilePhoto from "./assets/shakib-profile.jpg";
 
-const codeforcesProfile = "https://codeforces.com/profile/m_i_shakib__";
+const codeforcesProfile = "https://codeforces.com/profile/m_i_shakib";
 
 const featuredProjects = [
   {
