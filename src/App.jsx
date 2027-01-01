@@ -1,4 +1,5 @@
 import "./App.css";
+import Certifications from "./Certifications";
 import BinaryBackground from "./BinaryBackground";
 import profilePhoto from "./assets/shakib-profile.jpg";
 
@@ -152,6 +153,7 @@ function App() {
             <a href="#about">About</a>
             <a href="#expertise">Expertise</a>
             <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
             <a href="#contact">Contact</a>
           </nav>
         </header>
@@ -322,6 +324,8 @@ function App() {
           </div>
         </section>
 
+        <Certifications />
+
         <section className="contact section-block" id="contact">
           <div className="contact-banner">
             <div>
@@ -359,6 +363,7 @@ function App() {
             <a href="#home">Home</a>
             <a href="#expertise">Expertise</a>
             <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
             <a href="#contact">Contact</a>
           </div>
         </footer>
