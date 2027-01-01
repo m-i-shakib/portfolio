@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const credentials = [
   {
@@ -104,6 +104,13 @@ const certificateCount = credentials.filter((item) => !item.scorecard).length;
 
 export default function Certifications() {
   const [category, setCategory] = useState("All");
+  // The fragment can arrive before React mounts the section on a direct visit.
+  useEffect(() => {
+    if (window.location.hash === "#certifications") {
+      document.getElementById("certifications")?.scrollIntoView({ behavior: "instant" });
+    }
+  }, []);
+
   const visible = credentials.filter(
     (item) => category === "All" || item.category === category,
   );
